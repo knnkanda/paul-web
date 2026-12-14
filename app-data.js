@@ -71,5 +71,14 @@ const apps = [
     visual: "math",
     visualLabel: "数学AI先生",
     visualSub: "15MATH"
+  },
+  {
+    title: "15equation 方程式ステップ",
+    description: "方程式を一段ずつ解くステップ練習アプリです。",
+    url: "https://knnkanda.github.io/15equation/",
+    tags: ["数学", "方程式", "ステップ"],
+    visual: "equation",
+    visualLabel: "方程式ステップ",
+    visualSub: "15EQUATION"
   }
 ];
