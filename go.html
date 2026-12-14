@@ -2,14 +2,19 @@
 <title>アプリを開いています</title></head><body>
 <p>アプリを開いています…</p>
 <script src="config.js"></script>
+<script src="app-data.js"></script>
 <script>
 const params = new URLSearchParams(location.search);
-const app = (params.get('app') || '').slice(0, 100);
+let app = (params.get('app') || '').slice(0, 100);
 let url = '/';
-try {
-  const parsed = new URL(params.get('url') || '/', location.origin);
-  if (parsed.protocol === 'https:') url = parsed.href;
-} catch (e) {}
+const found = (typeof apps !== 'undefined' ? apps : []).find((a) => a.visual === params.get('a'));
+if (found) { app = found.title; url = found.url; }
+else {
+  try {
+    const parsed = new URL(params.get('url') || '/', location.origin);
+    if (parsed.protocol === 'https:') url = parsed.href;
+  } catch (e) {}
+}
 function go() {
   if (APPS_SCRIPT_URL && app) {
     const body = JSON.stringify({app, at: new Date().toISOString()});

@@ -30,7 +30,7 @@ function renderApps() {
   grid.innerHTML = filtered.map((app) => `
     <article class="app-card">
       <a class="thumbnail ${app.visual}" href="${app.url}" target="_blank" rel="noreferrer noopener" aria-label="${app.title}を開く">
-        <div class="thumb-grid"></div><img class="qr" alt="${app.title}のQRコード" src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=2&data=${encodeURIComponent(location.origin + location.pathname.replace(/[^/]*$/, '') + 'go.html?app=' + encodeURIComponent(app.title) + '&url=' + encodeURIComponent(app.url))}"><div class="thumb-label"><small>${app.visualSub}</small>${app.visualLabel}</div>
+        <div class="thumb-grid"></div><img class="qr" alt="${app.title}のQRコード" src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=2&data=${encodeURIComponent(location.origin + '/go.html?a=' + app.visual)}"><div class="thumb-label"><small>${app.visualSub}</small>${app.visualLabel}</div>
       </a>
       <div class="card-content"><div class="card-top"><div><h3 class="card-title">${app.title}</h3><p class="card-description">${app.description}</p></div><a class="card-link" href="${app.url}" target="_blank" rel="noreferrer noopener" aria-label="${app.title}を開く">OPEN ↗</a></div><div class="tags">${app.tags.map((tag) => `<span class="tag">#${tag}</span>`).join('')}</div></div>
     </article>`).join('');
