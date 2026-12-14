@@ -1,5 +1,7 @@
 # Learning Lab
 
+https://paul-web-lake.vercel.app/
+
 学習アプリ専用の静的LPです。新しいアプリは `app-data.js` の `apps` 配列へ、同じ形式のオブジェクトを追加してください。
 
 ## 主要ファイル
