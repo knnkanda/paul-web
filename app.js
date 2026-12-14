@@ -56,7 +56,7 @@ async function renderRanking(monthOffset = 0) {
   if (!APPS_SCRIPT_URL) { list.innerHTML = '<li>記録の準備中です。</li>'; return; }
   list.innerHTML = '<li>集計中…</li>';
   try {
-    const ranking = await (await fetch(`${APPS_SCRIPT_URL}?month=${month}`)).json();
+    const ranking = (await (await fetch(`${APPS_SCRIPT_URL}?month=${month}`)).json()).filter((r) => r.app !== 'テスト' && r.app !== 'Day1');
     list.innerHTML = ranking.length
       ? ranking.map((r) => `<li>${escapeHtml(r.app)}（${Number(r.count) || 0}回）</li>`).join('')
       : '<li>この月の記録はまだありません。</li>';
