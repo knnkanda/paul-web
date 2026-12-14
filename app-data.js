@@ -116,5 +116,14 @@ const apps = [
     visual: "order",
     visualLabel: "オーダーブロック・ファースト",
     visualSub: "ORDER BLOCK FIRST"
+  },
+  {
+    title: "オーダーブロック",
+    description: "ブロックで数の順序とまとまりを学ぶアプリです。",
+    url: "https://knnkanda.github.io/order-blocks/",
+    tags: ["算数", "順序", "ブロック"],
+    visual: "blocks",
+    visualLabel: "オーダーブロック",
+    visualSub: "ORDER BLOCKS"
   }
 ];

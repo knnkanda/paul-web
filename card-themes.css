@@ -66,3 +66,10 @@
     linear-gradient(135deg, #48bb78 0%, #38b2ac 58%, #4299e1 100%);
 }
 .thumbnail.order .thumb-label { color: #276749; }
+
+.thumbnail.blocks {
+  background:
+    radial-gradient(circle at 20% 24%, rgba(255,255,255,.55) 0 10%, transparent 11%),
+    linear-gradient(135deg, #ecc94b 0%, #ed8936 58%, #e53e3e 100%);
+}
+.thumbnail.blocks .thumb-label { color: #9c4221; }
