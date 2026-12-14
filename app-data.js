@@ -107,5 +107,14 @@ const apps = [
     visual: "nanpure",
     visualLabel: "因数分解ナンプレ",
     visualSub: "18FACTORIZATION"
+  },
+  {
+    title: "オーダーブロック・ファースト",
+    description: "数の順序とブロックの感覚を育てる学習アプリです。",
+    url: "https://knnkanda.github.io/order-block-first/",
+    tags: ["算数", "順序", "ブロック"],
+    visual: "order",
+    visualLabel: "オーダーブロック・ファースト",
+    visualSub: "ORDER BLOCK FIRST"
   }
 ];
