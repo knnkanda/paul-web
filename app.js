@@ -16,7 +16,7 @@ function renderTags() {
 
 function getFilteredApps() {
   const query = searchInput.value.trim().toLowerCase();
-  return apps.filter((app) => {
+  return [...apps].reverse().filter((app) => {
     const matchesTag = selectedTag === 'すべて' || app.tags.includes(selectedTag);
     const searchable = [app.title, app.description, ...app.tags].join(' ').toLowerCase();
     return matchesTag && (!query || searchable.includes(query));
