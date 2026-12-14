@@ -89,5 +89,14 @@ const apps = [
     visual: "kuku",
     visualLabel: "九九因数フラッシュ",
     visualSub: "KUKU FACTOR"
+  },
+  {
+    title: "立体の表面積ナビ",
+    description: "立体の表面積を図形で理解する学習アプリです。",
+    url: "https://knnkanda.github.io/solid-geometry/",
+    tags: ["数学", "立体", "表面積"],
+    visual: "solid",
+    visualLabel: "立体の表面積ナビ",
+    visualSub: "SOLID GEOMETRY"
   }
 ];
