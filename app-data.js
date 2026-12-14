@@ -92,7 +92,7 @@ const apps = [
   },
   {
     title: "立体の表面積ナビ",
-    description: "立体の表面積を図形で理解する学習アプリです。",
+    description: "底面積・側面積・表面積・容積を図形で理解する学習アプリです。ヒントで公式も覚えられます。",
     url: "https://knnkanda.github.io/solid-geometry/",
     tags: ["数学", "立体", "表面積"],
     visual: "solid",
