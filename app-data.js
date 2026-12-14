@@ -143,5 +143,14 @@ const apps = [
     visual: "gomoku",
     visualLabel: "対決五目並べ",
     visualSub: "20GOMOKU"
+  },
+  {
+    title: "21dots 陣取りドット",
+    description: "線を引いて四角を囲む陣取りゲームです。最後にシェアも計算します。",
+    url: "https://knnkanda.github.io/21dots/",
+    tags: ["ゲーム", "陣取り", "割合"],
+    visual: "dots",
+    visualLabel: "陣取りドット",
+    visualSub: "21DOTS"
   }
 ];
