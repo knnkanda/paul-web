@@ -49,3 +49,6 @@
     linear-gradient(135deg, #38b2ac 0%, #63b3ed 58%, #7c5cff 100%);
 }
 .thumbnail.solid .thumb-label { color: #2563eb; }
+
+.thumbnail .qr { position:absolute; right:14px; bottom:14px; width:76px; height:76px; background:#fff; border-radius:10px; padding:4px; box-shadow:0 8px 18px rgba(39,60,66,.18); }
+#ranking-list { font-size:16px; line-height:2; }

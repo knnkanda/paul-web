@@ -1,0 +1,23 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>アプリを開いています</title></head><body>
+<p>アプリを開いています…</p>
+<script src="config.js"></script>
+<script>
+const params = new URLSearchParams(location.search);
+const app = params.get('app') || '';
+const url = params.get('url') || '/';
+async function go() {
+  if (APPS_SCRIPT_URL) {
+    try {
+      await fetch(APPS_SCRIPT_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: {'Content-Type': 'text/plain'},
+        body: JSON.stringify({app, at: new Date().toISOString()})
+      });
+    } catch (e) {}
+  }
+  location.replace(url);
+}
+go();
+</script></body></html>
