@@ -1,24 +1,36 @@
 // Googleスプレッドシートの拡張機能 > Apps Script に貼り付けて、
 // ウェブアプリとして公開してください（実行: 自分 / アクセス: 全員）。
 // 公開URLを config.js の APPS_SCRIPT_URL に入れてください。
+// 記録するのはアプリ名と日時だけです。生徒個人は特定しません。
 
 function doPost(e) {
-  const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('log')
-    || SpreadsheetApp.getActiveSpreadsheet().insertSheet('log');
-  const data = JSON.parse(e.postData.contents);
-  sheet.appendRow([new Date(data.at), data.app]);
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('log')
+      || SpreadsheetApp.getActiveSpreadsheet().insertSheet('log');
+    const data = JSON.parse(e.postData.contents);
+    const app = String(data.app || '').slice(0, 100);
+    if (!app) return ContentService.createTextOutput('ignored');
+    const at = new Date(data.at);
+    sheet.appendRow([isNaN(at) ? new Date() : at, app]);
   return ContentService.createTextOutput('ok');
+  } finally {
+    lock.releaseLock();
+  }
 }
 
 function doGet(e) {
   const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('log');
   const counts = {};
+  const match = /^(\d{4})-(\d{2})$/.exec((e && e.parameter && e.parameter.month) || '');
+  const now = new Date();
+  const year = match ? Number(match[1]) : now.getFullYear();
+  const month = match ? Number(match[2]) - 1 : now.getMonth();
   if (sheet) {
-    const now = new Date();
-    const rows = sheet.getDataRange().getValues();
-    rows.forEach(function (row) {
+    sheet.getDataRange().getValues().forEach(function (row) {
       const d = new Date(row[0]);
-      if (d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth()) {
+      if (!isNaN(d) && d.getFullYear() === year && d.getMonth() === month && row[1]) {
         counts[row[1]] = (counts[row[1]] || 0) + 1;
       }
     });
