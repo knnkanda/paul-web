@@ -98,5 +98,14 @@ const apps = [
     visual: "solid",
     visualLabel: "立体の表面積ナビ",
     visualSub: "SOLID GEOMETRY"
+  },
+  {
+    title: "18factorization 因数分解ナンプレ",
+    description: "素因数分解や因数分解のヒントで解くナンプレです。4×4から9×9まであります。",
+    url: "https://knnkanda.github.io/18factorization/",
+    tags: ["数学", "因数分解", "ナンプレ"],
+    visual: "nanpure",
+    visualLabel: "因数分解ナンプレ",
+    visualSub: "18FACTORIZATION"
   }
 ];
