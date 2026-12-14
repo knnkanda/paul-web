@@ -80,5 +80,14 @@ const apps = [
     visual: "equation",
     visualLabel: "方程式ステップ",
     visualSub: "15EQUATION"
+  },
+  {
+    title: "九九因数フラッシュ",
+    description: "数値を見て九九の因数パターンが浮かぶゲームです。出た数になる九九表のマスを全部タップします。",
+    url: "https://knnkanda.github.io/15kuku-factor/",
+    tags: ["算数", "九九", "因数"],
+    visual: "kuku",
+    visualLabel: "九九因数フラッシュ",
+    visualSub: "KUKU FACTOR"
   }
 ];
