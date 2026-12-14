@@ -73,3 +73,10 @@
     linear-gradient(135deg, #ecc94b 0%, #ed8936 58%, #e53e3e 100%);
 }
 .thumbnail.blocks .thumb-label { color: #9c4221; }
+
+.thumbnail.othello {
+  background:
+    radial-gradient(circle at 20% 24%, rgba(255,255,255,.55) 0 10%, transparent 11%),
+    linear-gradient(135deg, #276749 0%, #1e7a46 58%, #111111 100%);
+}
+.thumbnail.othello .thumb-label { color: #22543d; }

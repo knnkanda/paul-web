@@ -125,5 +125,14 @@ const apps = [
     visual: "blocks",
     visualLabel: "オーダーブロック",
     visualSub: "ORDER BLOCKS"
+  },
+  {
+    title: "19othello 対決オセロ",
+    description: "スマートフォンで白黒交代に打つ対決オセロです。最後にシェアも計算します。",
+    url: "https://knnkanda.github.io/19othello/",
+    tags: ["ゲーム", "オセロ", "割合"],
+    visual: "othello",
+    visualLabel: "対決オセロ",
+    visualSub: "19OTHELLO"
   }
 ];
