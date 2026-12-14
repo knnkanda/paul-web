@@ -25,3 +25,15 @@
 .thumbnail.addition .thumb-label { color: #b84b4b; }
 .thumbnail.table .thumb-label { color: #3154a3; }
 .thumbnail.make10 .thumb-label { color: #b44a21; }
+.thumbnail.equation {
+  background:
+    radial-gradient(circle at 80% 22%, rgba(255,255,255,.55) 0 10%, transparent 11%),
+    linear-gradient(135deg, #7c5cff 0%, #b18cff 52%, #f0a6ff 100%);
+}
+.thumbnail.math {
+  background:
+    radial-gradient(circle at 18% 26%, rgba(217,242,106,.7) 0 10%, transparent 11%),
+    linear-gradient(135deg, #9333ea 0%, #db2777 58%, #ff9a66 100%);
+}
+.thumbnail.equation .thumb-label { color: #5b3df0; }
+.thumbnail.math .thumb-label { color: #a21c5c; }
