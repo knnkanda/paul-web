@@ -62,5 +62,14 @@ const apps = [
     visual: "make10",
     visualLabel: "MAKE 10",
     visualSub: "NUMBER PUZZLE"
+  },
+  {
+    title: "15MATH 数学AI先生",
+    description: "高校受験向け、中学数学全30単元の基礎練習アプリです。途中式もタップ入力できます。",
+    url: "https://knnkanda.github.io/15MATH/",
+    tags: ["数学", "高校受験", "途中式"],
+    visual: "math",
+    visualLabel: "数学AI先生",
+    visualSub: "15MATH"
   }
 ];
