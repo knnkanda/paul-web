@@ -134,5 +134,14 @@ const apps = [
     visual: "othello",
     visualLabel: "対決オセロ",
     visualSub: "19OTHELLO"
+  },
+  {
+    title: "20gomoku 対決五目並べ",
+    description: "スマートフォンで白黒交代に打つ五目並べです。最後にシェアも計算します。",
+    url: "https://knnkanda.github.io/20gomoku/",
+    tags: ["ゲーム", "五目並べ", "割合"],
+    visual: "gomoku",
+    visualLabel: "対決五目並べ",
+    visualSub: "20GOMOKU"
   }
 ];

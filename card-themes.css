@@ -80,3 +80,10 @@
     linear-gradient(135deg, #276749 0%, #1e7a46 58%, #111111 100%);
 }
 .thumbnail.othello .thumb-label { color: #22543d; }
+
+.thumbnail.gomoku {
+  background:
+    radial-gradient(circle at 20% 24%, rgba(255,255,255,.55) 0 10%, transparent 11%),
+    linear-gradient(135deg, #ecc94b 0%, #d69e2e 58%, #744210 100%);
+}
+.thumbnail.gomoku .thumb-label { color: #744210; }
